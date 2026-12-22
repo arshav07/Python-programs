@@ -1,131 +1,196 @@
-# Python Programs 🐍
+# Python Programming & Problem Solving 🐍
 
-A collection of Python programs and practical exercises developed while learning Python during my B.Tech in Information Technology.
+## Overview
 
-This repository documents my programming journey, covering fundamental concepts, problem-solving techniques, object-oriented programming, data structures, and classic algorithms.
+This repository contains Python programs and practical exercises developed while learning Python as part of my B.Tech in Information Technology.
 
-## 📚 Topics Covered
+It documents my learning journey, covering Python fundamentals, problem-solving techniques, algorithms, data structures, object-oriented programming, and advanced Python concepts.
 
-### 1. Python Fundamentals
-- Input and Output (`hello.py`)
-- Conditional Statements (`if_else.py`)
-- Loops (`loops.py`, `loops_practice.py`)
-- Functions (`functions.py`)
+The repository is organized into topic-based folders to make learning, navigation, and maintenance easier.
 
-### 2. Strings, Lists & Problem Solving
-- Strings (`strings.py`, `count_vowels.py`, `reverse_string.py`, `palindrome.py`)
-- Lists (`lists.py`, `find_largest.py`, `second_largest.py`, `remove_duplicates.py`)
+## Learning Objectives
 
-### 3. Math & Number Theory
-- Armstrong Number (`armstrong_number.py`)
-- Factorial (`factorial.py`)
-- Fibonacci Series (`fibonacci.py`)
-- GCD and LCM using Euclid's Algorithm (`gcd_lcm.py`)
-- Prime Number Check (`prime_number.py`)
+- Strengthen Python programming fundamentals.
+- Develop logical thinking and problem-solving skills.
+- Understand and implement common algorithms.
+- Learn essential data structures.
+- Practise writing clean, readable, and reusable code.
+- Build a strong foundation for software development and technical interviews.
 
-### 4. Functional Tools, Files & Exceptions
-- Lambda Functions & `map` (`lambda_functions.py`)
-- File Handling (`file_handling.py`)
-- Exception Handling (`exception_handling.py`)
+## Technologies & Tools
 
-### 5. Recursion & Dynamic Programming
-- Recursive Factorial (`recursion.py`)
-- Memoized Fibonacci (`fibonacci_dp.py`)
+- **Language:** Python 3
+- **IDE:** Antigravity
+- **Version Control:** Git and GitHub
+- **Testing:** pytest
+- **Libraries:** Python Standard Library
 
-### 6. Searching Algorithms
-- Linear Search (`linear_search.py`)
-- Binary Search (`binary_search.py`)
-
-### 7. Sorting Algorithms
-- Bubble Sort (`bubble_sort.py`)
-- Selection Sort (`selection_sort.py`)
-- Insertion Sort (`insertion_sort.py`)
-- Merge Sort (`merge_sort.py`)
-- Quick Sort (`quick_sort.py`)
-
-### 8. OOP & Data Structures
-- Classes and Objects (`classes_objects.py`)
-- Stack (`stack.py`)
-- Queue using `collections.deque` (`deque_queue.py`)
-- Circular Queue (`circular_queue.py`)
-- Singly Linked List (`linked_list.py`)
-- Doubly Linked List (`doubly_linked_list.py`)
-- Binary Tree & Inorder Traversal (`binary_tree.py`)
-- Graph & Depth-First Search (`graph.py`)
-
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 Python-programs/
 │
-├── armstrong_number.py
-├── binary_search.py
-├── binary_tree.py
-├── bubble_sort.py
-├── circular_queue.py
-├── classes_objects.py
-├── count_vowels.py
-├── deque_queue.py
-├── doubly_linked_list.py
-├── exception_handling.py
-├── factorial.py
-├── fibonacci.py
-├── fibonacci_dp.py
-├── file_handling.py
-├── find_largest.py
-├── functions.py
-├── gcd_lcm.py
-├── graph.py
-├── hello.py
-├── if_else.py
-├── insertion_sort.py
-├── lambda_functions.py
-├── linear_search.py
-├── linked_list.py
-├── lists.py
-├── loops.py
-├── loops_practice.py
-├── merge_sort.py
-├── palindrome.py
-├── prime_number.py
-├── quick_sort.py
-├── recursion.py
-├── remove_duplicates.py
-├── reverse_string.py
-├── second_largest.py
-├── selection_sort.py
-├── stack.py
-├── strings.py
+├── python_basics/
+│   ├── functions.py
+│   ├── hello.py
+│   ├── if_else.py
+│   ├── lists.py
+│   ├── loops.py
+│   ├── loops_practice.py
+│   └── strings.py
+│
+├── problem_solving/
+│   ├── armstrong_number.py
+│   ├── count_vowels.py
+│   ├── factorial.py
+│   ├── fibonacci.py
+│   ├── find_largest.py
+│   ├── gcd_lcm.py
+│   ├── palindrome.py
+│   ├── prime_number.py
+│   ├── remove_duplicates.py
+│   ├── reverse_string.py
+│   └── second_largest.py
+│
+├── algorithms/
+│   ├── binary_search.py
+│   ├── bubble_sort.py
+│   ├── fibonacci_dp.py
+│   ├── insertion_sort.py
+│   ├── linear_search.py
+│   ├── merge_sort.py
+│   ├── quick_sort.py
+│   └── selection_sort.py
+│
+├── data_structures/
+│   ├── binary_tree.py
+│   ├── circular_queue.py
+│   ├── deque_queue.py
+│   ├── doubly_linked_list.py
+│   ├── graph.py
+│   ├── linked_list.py
+│   └── stack.py
+│
+├── advanced/
+│   ├── classes_objects.py
+│   ├── exception_handling.py
+│   ├── file_handling.py
+│   ├── lambda_functions.py
+│   └── recursion.py
+│
+├── tests/
+│   ├── test_factorial.py
+│   ├── test_gcd_lcm.py
+│   ├── test_palindrome.py
+│   └── test_prime_number.py
+│
+├── .gitignore
 └── README.md
 ```
 
-*(38 Python files total. `Bubble Sort.py`, `Selection Sort.py`, `Insertion Sort.py`, and `queue.py` were renamed to `bubble_sort.py`, `selection_sort.py`, `insertion_sort.py`, and `deque_queue.py` to follow PEP 8 naming conventions and avoid shadowing Python's standard-library `queue` module.)*
+The repository currently contains **38 Python learning programs**, organized into five topic-based folders, along with automated tests.
 
-## ▶️ How to Run
+## Topics Covered
+
+### 1. Python Fundamentals
+- Input and output
+- Conditional statements
+- Loops
+- Functions
+- Strings
+- Lists
+
+### 2. Problem Solving
+- Armstrong number
+- Factorial
+- Fibonacci series
+- Finding the largest and second-largest elements
+- GCD and LCM
+- Palindrome checking
+- Prime number checking
+- Removing duplicates
+- Reversing strings
+- Counting vowels
+
+### 3. Algorithms
+- Linear search
+- Binary search
+- Bubble sort
+- Selection sort
+- Insertion sort
+- Merge sort
+- Quick sort
+- Dynamic programming
+
+### 4. Data Structures
+- Stack
+- Queue
+- Circular queue
+- Singly linked list
+- Doubly linked list
+- Binary tree
+- Graph and depth-first search
+
+### 5. Advanced Python
+- Classes and objects
+- Exception handling
+- File handling
+- Lambda functions
+- Recursion
+
+## How to Run
 
 1. Install Python 3.
-2. Clone this repository.
-3. Open the repository in VS Code.
-4. Run any Python file using:
+2. Clone the repository:
 
 ```bash
-py filename.py
+git clone https://github.com/arshav07/Python-programs.git
 ```
 
-Example:
+3. Open the repository folder in your IDE.
+4. Run a Python file using:
 
 ```bash
-py hello.py
+py python_basics/hello.py
 ```
 
-## 🎯 Learning Goals
+You can replace the file path with any other program in the repository.
 
-- Strengthen Python programming fundamentals.
-- Improve logical thinking and problem-solving skills.
-- Practise data structures and algorithms.
-- Build practical Python applications.
+## Testing
 
-## 👩‍💻 About
+This repository uses **pytest** for automated testing.
+
+The current test suite covers:
+
+- Factorial calculations
+- GCD and LCM calculations
+- Palindrome checking
+- Prime number checking
+
+Install pytest:
+
+```bash
+py -m pip install pytest
+```
+
+Run all tests from the repository root:
+
+```bash
+py -m pytest -p no:cacheprovider
+```
+
+**Current test status:** 29 tests passed.
+
+## Future Improvements
+
+- Expand Python fundamentals.
+- Add more problem-solving exercises.
+- Implement additional algorithms and data structures.
+- Improve code quality and documentation.
+- Expand automated test coverage.
+- Develop practical Python projects.
+
+## About
 
 **Arsha V**
 
