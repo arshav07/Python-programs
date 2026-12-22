@@ -1,15 +1,29 @@
-num = int(input("Enter a number: "))
+def is_armstrong(num):
+    """Return True if num is an Armstrong number, False otherwise.
 
-temp = num
-power = len(str(num))
-total = 0
+    Negative numbers return False so the '-' sign is not counted as a digit.
+    """
+    if num < 0:
+        return False
 
-while temp > 0:
-    digit = temp % 10
-    total += digit ** power
-    temp //= 10
+    temp = num
+    power = len(str(num))
+    total = 0
 
-if total == num:
-    print("Armstrong number")
-else:
-    print("Not an Armstrong number")
+    while temp > 0:
+        digit = temp % 10
+        total += digit ** power
+        temp //= 10
+
+    return total == num
+
+
+if __name__ == "__main__":
+    try:
+        number = int(input("Enter a number: "))
+        if is_armstrong(number):
+            print(f"{number} is an Armstrong number")
+        else:
+            print(f"{number} is not an Armstrong number")
+    except ValueError:
+        print("Invalid input: please enter a valid integer.")
